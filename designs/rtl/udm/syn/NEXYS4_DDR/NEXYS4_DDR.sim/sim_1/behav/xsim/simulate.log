@@ -1,0 +1,18 @@
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+TEST 1: X=00000000 Y=00000000 EXPECTED=00000000
+PASS test 1: ANGLE=00000000
+TEST 2: X=00010000 Y=00010000 EXPECTED=1921dac2
+PASS test 2: ANGLE=1921dac2
+TEST 3: X=ffff0000 Y=00010000 EXPECTED=4b65d16b
+PASS test 3: ANGLE=4b65d16b
+TEST 4: X=ffff0000 Y=ffff0000 EXPECTED=b499ed71
+PASS test 4: ANGLE=b499ed71
+TEST 5: X=00010000 Y=ffff0000 EXPECTED=e6dde41a
+PASS test 5: ANGLE=e6dde41a
+TEST 6: X=00000000 Y=00010000 EXPECTED=32441b8e
+PASS test 6: ANGLE=32441b8e
+TEST 7: X=80000000 Y=7fffffff EXPECTED=4b65f1ff
+PASS test 7: ANGLE=4b65f1ff
+PASS: 7 reference vectors; latency = 33 clocks
+$finish called at time : 2696 ns : File "C:/Users/grosb/Vivado/aal-lab3/activecore-master/designs/rtl/udm/syn/NEXYS4_DDR/NEXYS4_DDR.srcs/sim_1/new/tb_cordic_vivado.sv" Line 162
