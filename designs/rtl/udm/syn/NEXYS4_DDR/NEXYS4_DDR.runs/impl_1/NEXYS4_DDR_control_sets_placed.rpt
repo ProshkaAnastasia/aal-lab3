@@ -1,7 +1,7 @@
 Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
-| Date         : Wed Nov 25 20:32:36 2026
+| Date         : Thu Nov 26 19:49:43 2026
 | Host         : Mi running 64-bit major release  (build 9200)
 | Command      : report_control_sets -verbose -file NEXYS4_DDR_control_sets_placed.rpt
 | Design       : NEXYS4_DDR
@@ -79,26 +79,26 @@ Table of Contents
 |  sys_clk/inst/clk_out1 | cordic/iteration[4]_i_2_n_0                    | udm/udm_controller/rst0                            |                1 |              5 |
 |  sys_clk/inst/clk_out1 |                                                | udm/uart_rx/SR[0]                                  |                2 |              8 |
 |  sys_clk/inst/clk_out1 | udm/uart_rx/dout_bo[7]_i_1_n_0                 | reset_sync/Q[0]                                    |                2 |              8 |
-|  sys_clk/inst/clk_out1 | udm/udm_controller/tx_sendbyte[7]_i_2_n_0      | udm/udm_controller/tx_sendbyte[7]_i_1_n_0          |                2 |              8 |
 |  sys_clk/inst/clk_out1 | udm/udm_controller/tx_dout_bo[7]_i_1_n_0       |                                                    |                3 |              8 |
 |  sys_clk/inst/clk_out1 | udm/udm_controller/tx_sendbyte_ff_0            |                                                    |                2 |              8 |
+|  sys_clk/inst/clk_out1 | udm/udm_controller/tx_sendbyte[7]_i_2_n_0      | udm/udm_controller/tx_sendbyte[7]_i_1_n_0          |                2 |              8 |
 |  sys_clk/inst/clk_out1 | udm/uart_tx/databuf_0                          | reset_sync/Q[0]                                    |                2 |              8 |
 |  sys_clk/inst/clk_out1 |                                                | udm/udm_controller/FSM_sequential_state[2]_i_1_n_0 |                7 |              9 |
 |  sys_clk/inst/clk_out1 |                                                | reset_sync/Q[0]                                    |                7 |             14 |
 |  sys_clk/inst/clk_out1 |                                                |                                                    |               10 |             16 |
 |  sys_clk/inst/clk_out1 | udm/udm_controller/reset_syncbuf_reg[0][0]     |                                                    |                4 |             16 |
 |  sys_clk/inst/clk_out1 | udm/uart_rx/bitperiod_o[28]_i_1_n_0            | reset_sync/Q[0]                                    |               11 |             30 |
-|  sys_clk/inst/clk_out1 | udm/udm_controller/bus_we_o_reg_0[0]           | udm/udm_controller/rst0                            |               17 |             32 |
-|  sys_clk/inst/clk_out1 | udm/udm_controller/E[0]                        | udm/udm_controller/rst0                            |               15 |             32 |
-|  sys_clk/inst/clk_out1 | udm/udm_controller/bus_req_o_reg_1[0]          | reset_sync/Q[0]                                    |               13 |             32 |
-|  sys_clk/inst/clk_out1 | udm/udm_controller/bus_req_o_reg_0[0]          | udm/udm_controller/rst0                            |               10 |             32 |
 |  sys_clk/inst/clk_out1 | cordic/done                                    | udm/udm_controller/rst0                            |                9 |             32 |
+|  sys_clk/inst/clk_out1 | udm/udm_controller/bus_req_o_reg_0[0]          | udm/udm_controller/rst0                            |               10 |             32 |
+|  sys_clk/inst/clk_out1 | udm/udm_controller/bus_req_o_reg_1[0]          | reset_sync/Q[0]                                    |               13 |             32 |
+|  sys_clk/inst/clk_out1 | udm/udm_controller/bus_we_o_reg_0[0]           | udm/udm_controller/rst0                            |               17 |             32 |
 |  sys_clk/inst/clk_out1 | udm/uart_rx/clk_counter                        | reset_sync/Q[0]                                    |                5 |             32 |
 |  sys_clk/inst/clk_out1 | udm/udm_controller/RD_DATA_reg[31]_i_1_n_0     |                                                    |               11 |             32 |
 |  sys_clk/inst/clk_out1 | udm/udm_controller/bus_addr_bo[31]_i_1_n_0     | udm/udm_controller/FSM_sequential_state[2]_i_1_n_0 |                7 |             32 |
 |  sys_clk/inst/clk_out1 | udm/udm_controller/bus_wdata_bo[31]_i_1_n_0    | udm/udm_controller/FSM_sequential_state[2]_i_1_n_0 |                7 |             32 |
 |  sys_clk/inst/clk_out1 | udm/udm_controller/timeout_counter[31]_i_2_n_0 | udm/udm_controller/timeout_counter[31]_i_1_n_0     |                9 |             32 |
 |  sys_clk/inst/clk_out1 | udm/udm_controller/tr_length[31]_i_2_n_0       | udm/udm_controller/tr_length[31]_i_1_n_0           |               15 |             32 |
+|  sys_clk/inst/clk_out1 | udm/udm_controller/E[0]                        | udm/udm_controller/rst0                            |               15 |             32 |
 |  sys_clk/inst/clk_out1 | udm/uart_tx/clk_counter                        | reset_sync/Q[0]                                    |                5 |             32 |
 |  sys_clk/inst/clk_out1 | cordic/x[33]_i_1_n_0                           | udm/udm_controller/rst0                            |               36 |            102 |
 +------------------------+------------------------------------------------+----------------------------------------------------+------------------+----------------+

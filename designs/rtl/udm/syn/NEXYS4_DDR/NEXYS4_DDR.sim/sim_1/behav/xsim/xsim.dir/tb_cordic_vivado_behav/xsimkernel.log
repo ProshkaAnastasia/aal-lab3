@@ -1,7 +1,7 @@
-Running: xsim.dir/tb_cordic_vivado_behav/xsimk.exe -simmode gui -wdb tb_cordic_vivado_behav.wdb -simrunnum 0 -socket 53084
+Running: xsim.dir/tb_cordic_vivado_behav/xsimk.exe -simmode gui -wdb tb_cordic_vivado_behav.wdb -simrunnum 0 -socket 56200
 Design successfully loaded
-Design Loading Memory Usage: 8636 KB (Peak: 8636 KB)
-Design Loading CPU Usage: 0 ms
+Design Loading Memory Usage: 7940 KB (Peak: 7940 KB)
+Design Loading CPU Usage: 46 ms
 Simulation completed
-Simulation Memory Usage: 10224 KB (Peak: 10224 KB)
-Simulation CPU Usage: 0 ms
+Simulation Memory Usage: 12196 KB (Peak: 12196 KB)
+Simulation CPU Usage: 156 ms

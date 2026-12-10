@@ -113,7 +113,6 @@ module cordic_atan2_csr (
         end
     end
 
-    // Автомат и вычислительный тракт CORDIC.
     always_ff @(posedge clk) begin
         if (rst) begin
             state <= IDLE;
